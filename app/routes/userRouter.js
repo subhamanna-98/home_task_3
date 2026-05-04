@@ -9,7 +9,7 @@ const router = express.Router();
 
 
 // admin
-router.post('/admil/register',adminController.AdminRegister)
+router.post('/admin/register',adminController.AdminRegister)
 router.post('/admin/login',adminController.AdminLogin)
 
 // employee
